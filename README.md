@@ -5,7 +5,7 @@
 **CS Senior (B.Tech CSE · Minor in AI & ML) · Software Engineer**  
 Building full-stack web apps, fast PostgreSQL backends, and applied ML systems.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://YOUR_VERCEL_URL)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://sayujya-deshpande-sable.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sayujya-deshpande-34793a2a4)
 [![Email](https://img.shields.io/badge/Email-deshpandesayujya1008%40gmail.com-1C1917?style=for-the-badge&logo=gmail&logoColor=white)](mailto:deshpandesayujya1008@gmail.com)
 
