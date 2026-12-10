@@ -45,9 +45,14 @@ Building full-stack web apps, fast PostgreSQL backends, and applied ML systems.
 
 ### GitHub Activity
 
+
+
 <div align="center">
 
-![Sayujya's GitHub Stats](https://github-readme-stats.vercel.app/api?username=dsayujya&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=dsayujya&layout=compact&theme=tokyonight&hide_border=true)
+[![Sayujya's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=dsayujya&theme=tokyo-night&hide_border=true)](https://github.com/dsayujya)
+
+[![GitHub Streak](https://streak-stats.demolab.com/?user=dsayujya&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+
+
 
 </div>
